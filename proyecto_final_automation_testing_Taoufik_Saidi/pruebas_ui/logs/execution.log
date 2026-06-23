@@ -1,0 +1,438 @@
+2026-06-21 23:57:34 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:34 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:35 - INFO - PASSED: test_producto_aparece_en_carrito
+2026-06-21 23:57:36 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:36 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:37 - INFO - PASSED: test_remover_producto_del_carrito
+2026-06-21 23:57:37 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:37 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:39 - INFO - PASSED: test_continue_shopping_vuelve_al_inventario
+2026-06-21 23:57:39 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:39 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:42 - INFO - PASSED: test_checkout_completo
+2026-06-21 23:57:42 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:42 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:44 - INFO - PASSED: test_checkout_sin_datos
+2026-06-21 23:57:44 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:44 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:46 - INFO - PASSED: test_checkout_sin_postal_code
+2026-06-21 23:57:46 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:46 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:47 - INFO - PASSED: test_inventory_muestra_titulo
+2026-06-21 23:57:47 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:48 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:49 - INFO - PASSED: test_agregar_producto_al_carrito
+2026-06-21 23:57:49 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:49 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:51 - INFO - PASSED: test_ir_al_carrito
+2026-06-21 23:57:51 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:51 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:52 - INFO - PASSED: test_login_exitoso
+2026-06-21 23:57:52 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:52 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:54 - INFO - PASSED: test_login_usuario_bloqueado
+2026-06-21 23:57:54 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:54 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:55 - INFO - PASSED: test_login_password_incorrecto
+2026-06-21 23:57:55 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:55 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:57 - INFO - PASSED: test_login_usuario_random_invalido[0]
+2026-06-21 23:57:57 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:57 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:57:58 - INFO - PASSED: test_login_usuario_random_invalido[1]
+2026-06-21 23:57:58 - INFO - ====== WebDriver manager ======
+2026-06-21 23:57:58 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-21 23:58:00 - INFO - PASSED: test_login_usuario_random_invalido[2]
+2026-06-22 00:06:31 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:31 - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-22 00:06:31 - INFO - Get LATEST chromedriver version for google-chrome
+2026-06-22 00:06:31 - INFO - WebDriver version 149.0.7827.155 selected
+2026-06-22 00:06:31 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.155/linux64/chromedriver-linux64.zip
+2026-06-22 00:06:31 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/149.0.7827.155/linux64/chromedriver-linux64.zip
+2026-06-22 00:06:32 - INFO - Driver downloading response is 200
+2026-06-22 00:06:32 - INFO - Driver has been saved in cache [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155]
+2026-06-22 00:06:34 - INFO - PASSED: test_producto_aparece_en_carrito
+2026-06-22 00:06:34 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:34 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:36 - INFO - PASSED: test_remover_producto_del_carrito
+2026-06-22 00:06:36 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:36 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:38 - INFO - PASSED: test_continue_shopping_vuelve_al_inventario
+2026-06-22 00:06:38 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:38 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:40 - INFO - PASSED: test_checkout_completo
+2026-06-22 00:06:41 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:41 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:42 - INFO - PASSED: test_checkout_sin_datos
+2026-06-22 00:06:43 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:43 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:45 - INFO - PASSED: test_checkout_sin_postal_code
+2026-06-22 00:06:45 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:45 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:47 - INFO - PASSED: test_inventory_muestra_titulo
+2026-06-22 00:06:47 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:47 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:48 - INFO - PASSED: test_agregar_producto_al_carrito
+2026-06-22 00:06:48 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:49 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:50 - INFO - PASSED: test_ir_al_carrito
+2026-06-22 00:06:50 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:50 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:52 - INFO - PASSED: test_login_exitoso
+2026-06-22 00:06:52 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:52 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:53 - INFO - PASSED: test_login_usuario_bloqueado
+2026-06-22 00:06:53 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:54 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:55 - INFO - PASSED: test_login_password_incorrecto
+2026-06-22 00:06:55 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:55 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:57 - INFO - PASSED: test_login_usuario_random_invalido[0]
+2026-06-22 00:06:57 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:57 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:06:58 - INFO - PASSED: test_login_usuario_random_invalido[1]
+2026-06-22 00:06:58 - INFO - ====== WebDriver manager ======
+2026-06-22 00:06:58 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 00:07:00 - INFO - PASSED: test_login_usuario_random_invalido[2]
+2026-06-22 19:34:50 - INFO - ====== WebDriver manager ======
+2026-06-22 19:34:50 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:34:52 - INFO - PASSED: test_producto_aparece_en_carrito
+2026-06-22 19:34:53 - INFO - ====== WebDriver manager ======
+2026-06-22 19:34:53 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:34:55 - INFO - PASSED: test_remover_producto_del_carrito
+2026-06-22 19:34:55 - INFO - ====== WebDriver manager ======
+2026-06-22 19:34:55 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:34:57 - INFO - PASSED: test_continue_shopping_vuelve_al_inventario
+2026-06-22 19:34:57 - INFO - ====== WebDriver manager ======
+2026-06-22 19:34:57 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:34:59 - INFO - PASSED: test_checkout_completo
+2026-06-22 19:34:59 - INFO - ====== WebDriver manager ======
+2026-06-22 19:35:00 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:35:02 - INFO - PASSED: test_checkout_sin_datos
+2026-06-22 19:35:02 - INFO - ====== WebDriver manager ======
+2026-06-22 19:35:02 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:35:04 - INFO - PASSED: test_checkout_sin_postal_code
+2026-06-22 19:35:04 - INFO - ====== WebDriver manager ======
+2026-06-22 19:35:04 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:35:06 - INFO - PASSED: test_inventory_muestra_titulo
+2026-06-22 19:35:06 - INFO - ====== WebDriver manager ======
+2026-06-22 19:35:06 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:35:08 - INFO - PASSED: test_agregar_producto_al_carrito
+2026-06-22 19:35:08 - INFO - ====== WebDriver manager ======
+2026-06-22 19:35:08 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:35:10 - INFO - PASSED: test_ir_al_carrito
+2026-06-22 19:35:10 - INFO - ====== WebDriver manager ======
+2026-06-22 19:35:10 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:35:12 - INFO - PASSED: test_login_exitoso
+2026-06-22 19:35:12 - INFO - ====== WebDriver manager ======
+2026-06-22 19:35:12 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:35:14 - INFO - PASSED: test_login_usuario_bloqueado
+2026-06-22 19:35:14 - INFO - ====== WebDriver manager ======
+2026-06-22 19:35:14 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:35:16 - INFO - PASSED: test_login_password_incorrecto
+2026-06-22 19:35:16 - INFO - ====== WebDriver manager ======
+2026-06-22 19:35:16 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:35:17 - INFO - PASSED: test_login_usuario_random_invalido[0]
+2026-06-22 19:35:18 - INFO - ====== WebDriver manager ======
+2026-06-22 19:35:18 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:35:19 - INFO - PASSED: test_login_usuario_random_invalido[1]
+2026-06-22 19:35:20 - INFO - ====== WebDriver manager ======
+2026-06-22 19:35:20 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:35:21 - INFO - PASSED: test_login_usuario_random_invalido[2]
+2026-06-22 19:36:54 - INFO - ====== WebDriver manager ======
+2026-06-22 19:36:54 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:36:56 - INFO - PASSED: test_producto_aparece_en_carrito
+2026-06-22 19:36:56 - INFO - ====== WebDriver manager ======
+2026-06-22 19:36:56 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:36:58 - INFO - PASSED: test_remover_producto_del_carrito
+2026-06-22 19:36:58 - INFO - ====== WebDriver manager ======
+2026-06-22 19:36:58 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:00 - INFO - PASSED: test_continue_shopping_vuelve_al_inventario
+2026-06-22 19:37:00 - INFO - ====== WebDriver manager ======
+2026-06-22 19:37:00 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:03 - INFO - PASSED: test_checkout_completo
+2026-06-22 19:37:03 - INFO - ====== WebDriver manager ======
+2026-06-22 19:37:03 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:05 - INFO - PASSED: test_checkout_sin_datos
+2026-06-22 19:37:05 - INFO - ====== WebDriver manager ======
+2026-06-22 19:37:05 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:07 - INFO - PASSED: test_checkout_sin_postal_code
+2026-06-22 19:37:08 - INFO - ====== WebDriver manager ======
+2026-06-22 19:37:08 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:09 - INFO - PASSED: test_inventory_muestra_titulo
+2026-06-22 19:37:09 - INFO - ====== WebDriver manager ======
+2026-06-22 19:37:09 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:11 - INFO - PASSED: test_agregar_producto_al_carrito
+2026-06-22 19:37:11 - INFO - ====== WebDriver manager ======
+2026-06-22 19:37:11 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:13 - INFO - PASSED: test_ir_al_carrito
+2026-06-22 19:37:13 - INFO - ====== WebDriver manager ======
+2026-06-22 19:37:13 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:15 - INFO - PASSED: test_login_exitoso
+2026-06-22 19:37:15 - INFO - ====== WebDriver manager ======
+2026-06-22 19:37:15 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:17 - INFO - PASSED: test_login_usuario_bloqueado
+2026-06-22 19:37:17 - INFO - ====== WebDriver manager ======
+2026-06-22 19:37:17 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:19 - INFO - PASSED: test_login_password_incorrecto
+2026-06-22 19:37:19 - INFO - ====== WebDriver manager ======
+2026-06-22 19:37:19 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:20 - INFO - PASSED: test_login_usuario_random_invalido[0]
+2026-06-22 19:37:20 - INFO - ====== WebDriver manager ======
+2026-06-22 19:37:20 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:22 - INFO - PASSED: test_login_usuario_random_invalido[1]
+2026-06-22 19:37:22 - INFO - ====== WebDriver manager ======
+2026-06-22 19:37:22 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 19:37:24 - INFO - PASSED: test_login_usuario_random_invalido[2]
+2026-06-22 20:54:15 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:15 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:18 - INFO - PASSED: test_producto_aparece_en_carrito
+2026-06-22 20:54:18 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:18 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:19 - INFO - PASSED: test_remover_producto_del_carrito
+2026-06-22 20:54:19 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:20 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:21 - INFO - PASSED: test_continue_shopping_vuelve_al_inventario
+2026-06-22 20:54:21 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:21 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:24 - INFO - PASSED: test_checkout_completo
+2026-06-22 20:54:24 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:24 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:26 - INFO - PASSED: test_checkout_sin_datos
+2026-06-22 20:54:26 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:26 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:28 - INFO - PASSED: test_checkout_sin_postal_code
+2026-06-22 20:54:28 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:28 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:30 - INFO - PASSED: test_inventory_muestra_titulo
+2026-06-22 20:54:30 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:30 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:31 - INFO - PASSED: test_agregar_producto_al_carrito
+2026-06-22 20:54:31 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:31 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:33 - INFO - PASSED: test_ir_al_carrito
+2026-06-22 20:54:33 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:33 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:34 - INFO - PASSED: test_login_exitoso
+2026-06-22 20:54:35 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:35 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:36 - INFO - PASSED: test_login_usuario_bloqueado
+2026-06-22 20:54:36 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:36 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:38 - INFO - PASSED: test_login_password_incorrecto
+2026-06-22 20:54:38 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:38 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:39 - INFO - PASSED: test_login_usuario_random_invalido[0]
+2026-06-22 20:54:39 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:39 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:41 - INFO - PASSED: test_login_usuario_random_invalido[1]
+2026-06-22 20:54:41 - INFO - ====== WebDriver manager ======
+2026-06-22 20:54:41 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 20:54:42 - INFO - PASSED: test_login_usuario_random_invalido[2]
+2026-06-22 21:11:55 - INFO - ====== WebDriver manager ======
+2026-06-22 21:11:55 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:11:58 - INFO - PASSED: test_producto_aparece_en_carrito
+2026-06-22 21:11:58 - INFO - ====== WebDriver manager ======
+2026-06-22 21:11:58 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:00 - INFO - PASSED: test_remover_producto_del_carrito
+2026-06-22 21:12:00 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:00 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:02 - INFO - PASSED: test_continue_shopping_vuelve_al_inventario
+2026-06-22 21:12:02 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:02 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:05 - INFO - PASSED: test_checkout_completo
+2026-06-22 21:12:05 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:05 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:07 - INFO - PASSED: test_checkout_sin_datos
+2026-06-22 21:12:08 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:08 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:10 - INFO - PASSED: test_checkout_sin_postal_code
+2026-06-22 21:12:10 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:10 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:12 - INFO - PASSED: test_inventory_muestra_titulo
+2026-06-22 21:12:12 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:12 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:14 - INFO - PASSED: test_agregar_producto_al_carrito
+2026-06-22 21:12:14 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:14 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:16 - INFO - PASSED: test_ir_al_carrito
+2026-06-22 21:12:16 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:16 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:18 - INFO - PASSED: test_login_exitoso
+2026-06-22 21:12:18 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:18 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:19 - INFO - PASSED: test_login_usuario_bloqueado
+2026-06-22 21:12:20 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:20 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:21 - INFO - PASSED: test_login_password_incorrecto
+2026-06-22 21:12:21 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:21 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:23 - INFO - PASSED: test_login_usuario_random_invalido[0]
+2026-06-22 21:12:24 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:24 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:25 - INFO - PASSED: test_login_usuario_random_invalido[1]
+2026-06-22 21:12:25 - INFO - ====== WebDriver manager ======
+2026-06-22 21:12:25 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:12:27 - INFO - PASSED: test_login_usuario_random_invalido[2]
+2026-06-22 21:14:37 - INFO - ====== WebDriver manager ======
+2026-06-22 21:14:37 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:14:39 - INFO - PASSED: test_producto_aparece_en_carrito
+2026-06-22 21:14:39 - INFO - ====== WebDriver manager ======
+2026-06-22 21:14:39 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:14:41 - INFO - PASSED: test_remover_producto_del_carrito
+2026-06-22 21:14:41 - INFO - ====== WebDriver manager ======
+2026-06-22 21:14:41 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:14:43 - INFO - PASSED: test_continue_shopping_vuelve_al_inventario
+2026-06-22 21:14:43 - INFO - ====== WebDriver manager ======
+2026-06-22 21:14:43 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:14:45 - INFO - PASSED: test_checkout_completo
+2026-06-22 21:14:46 - INFO - ====== WebDriver manager ======
+2026-06-22 21:14:46 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:14:48 - INFO - PASSED: test_checkout_sin_datos
+2026-06-22 21:14:48 - INFO - ====== WebDriver manager ======
+2026-06-22 21:14:48 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:14:51 - INFO - PASSED: test_checkout_sin_postal_code
+2026-06-22 21:14:51 - INFO - ====== WebDriver manager ======
+2026-06-22 21:14:51 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:14:52 - INFO - PASSED: test_inventory_muestra_titulo
+2026-06-22 21:14:53 - INFO - ====== WebDriver manager ======
+2026-06-22 21:14:53 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:14:54 - INFO - PASSED: test_agregar_producto_al_carrito
+2026-06-22 21:14:54 - INFO - ====== WebDriver manager ======
+2026-06-22 21:14:54 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:14:56 - INFO - PASSED: test_ir_al_carrito
+2026-06-22 21:14:56 - INFO - ====== WebDriver manager ======
+2026-06-22 21:14:56 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:14:58 - INFO - PASSED: test_login_con_datos_csv[standard_user-secret_sauce-success]
+2026-06-22 21:14:58 - INFO - ====== WebDriver manager ======
+2026-06-22 21:14:58 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:15:00 - INFO - PASSED: test_login_con_datos_csv[locked_out_user-secret_sauce-locked]
+2026-06-22 21:15:00 - INFO - ====== WebDriver manager ======
+2026-06-22 21:15:00 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:15:02 - INFO - PASSED: test_login_con_datos_csv[problem_user-secret_sauce-success]
+2026-06-22 21:15:02 - INFO - ====== WebDriver manager ======
+2026-06-22 21:15:02 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:15:03 - INFO - PASSED: test_login_exitoso
+2026-06-22 21:15:03 - INFO - ====== WebDriver manager ======
+2026-06-22 21:15:03 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:15:05 - INFO - PASSED: test_login_usuario_bloqueado
+2026-06-22 21:15:05 - INFO - ====== WebDriver manager ======
+2026-06-22 21:15:05 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:15:07 - INFO - PASSED: test_login_password_incorrecto
+2026-06-22 21:15:07 - INFO - ====== WebDriver manager ======
+2026-06-22 21:15:07 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:15:08 - INFO - PASSED: test_login_usuario_random_invalido[0]
+2026-06-22 21:15:09 - INFO - ====== WebDriver manager ======
+2026-06-22 21:15:09 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:15:10 - INFO - PASSED: test_login_usuario_random_invalido[1]
+2026-06-22 21:15:10 - INFO - ====== WebDriver manager ======
+2026-06-22 21:15:10 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:15:12 - INFO - PASSED: test_login_usuario_random_invalido[2]
+2026-06-22 21:16:46 - INFO - ====== WebDriver manager ======
+2026-06-22 21:16:46 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:16:48 - INFO - PASSED: test_producto_aparece_en_carrito
+2026-06-22 21:16:48 - INFO - ====== WebDriver manager ======
+2026-06-22 21:16:48 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:16:50 - INFO - PASSED: test_remover_producto_del_carrito
+2026-06-22 21:16:50 - INFO - ====== WebDriver manager ======
+2026-06-22 21:16:50 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:16:52 - INFO - PASSED: test_continue_shopping_vuelve_al_inventario
+2026-06-22 21:16:52 - INFO - ====== WebDriver manager ======
+2026-06-22 21:16:52 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:16:55 - INFO - PASSED: test_checkout_completo
+2026-06-22 21:16:55 - INFO - ====== WebDriver manager ======
+2026-06-22 21:16:55 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:16:57 - INFO - PASSED: test_checkout_sin_datos
+2026-06-22 21:16:57 - INFO - ====== WebDriver manager ======
+2026-06-22 21:16:57 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:00 - INFO - PASSED: test_checkout_sin_postal_code
+2026-06-22 21:17:00 - INFO - ====== WebDriver manager ======
+2026-06-22 21:17:00 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:01 - INFO - PASSED: test_inventory_muestra_titulo
+2026-06-22 21:17:02 - INFO - ====== WebDriver manager ======
+2026-06-22 21:17:02 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:03 - INFO - PASSED: test_agregar_producto_al_carrito
+2026-06-22 21:17:04 - INFO - ====== WebDriver manager ======
+2026-06-22 21:17:04 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:05 - INFO - PASSED: test_ir_al_carrito
+2026-06-22 21:17:05 - INFO - ====== WebDriver manager ======
+2026-06-22 21:17:06 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:07 - INFO - PASSED: test_login_con_datos_csv[standard_user-secret_sauce-success]
+2026-06-22 21:17:07 - INFO - ====== WebDriver manager ======
+2026-06-22 21:17:07 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:09 - INFO - PASSED: test_login_con_datos_csv[locked_out_user-secret_sauce-locked]
+2026-06-22 21:17:09 - INFO - ====== WebDriver manager ======
+2026-06-22 21:17:09 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:11 - INFO - PASSED: test_login_con_datos_csv[problem_user-secret_sauce-success]
+2026-06-22 21:17:11 - INFO - ====== WebDriver manager ======
+2026-06-22 21:17:11 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:12 - INFO - PASSED: test_login_exitoso
+2026-06-22 21:17:13 - INFO - ====== WebDriver manager ======
+2026-06-22 21:17:13 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:14 - INFO - PASSED: test_login_usuario_bloqueado
+2026-06-22 21:17:14 - INFO - ====== WebDriver manager ======
+2026-06-22 21:17:14 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:16 - INFO - PASSED: test_login_password_incorrecto
+2026-06-22 21:17:16 - INFO - ====== WebDriver manager ======
+2026-06-22 21:17:16 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:18 - INFO - PASSED: test_login_usuario_random_invalido[0]
+2026-06-22 21:17:18 - INFO - ====== WebDriver manager ======
+2026-06-22 21:17:18 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:20 - INFO - PASSED: test_login_usuario_random_invalido[1]
+2026-06-22 21:17:20 - INFO - ====== WebDriver manager ======
+2026-06-22 21:17:20 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:17:21 - INFO - PASSED: test_login_usuario_random_invalido[2]
+2026-06-22 21:51:01 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:01 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:04 - INFO - PASSED: test_producto_aparece_en_carrito
+2026-06-22 21:51:04 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:04 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:06 - INFO - PASSED: test_remover_producto_del_carrito
+2026-06-22 21:51:06 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:06 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:08 - INFO - PASSED: test_continue_shopping_vuelve_al_inventario
+2026-06-22 21:51:08 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:08 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:10 - INFO - PASSED: test_checkout_completo
+2026-06-22 21:51:10 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:10 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:13 - INFO - PASSED: test_checkout_sin_datos
+2026-06-22 21:51:13 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:13 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:16 - INFO - PASSED: test_checkout_sin_postal_code
+2026-06-22 21:51:16 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:16 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:18 - INFO - PASSED: test_inventory_muestra_titulo
+2026-06-22 21:51:18 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:18 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:20 - INFO - PASSED: test_agregar_producto_al_carrito
+2026-06-22 21:51:20 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:20 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:22 - INFO - PASSED: test_ir_al_carrito
+2026-06-22 21:51:22 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:22 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:24 - INFO - PASSED: test_login_con_datos_csv[standard_user-secret_sauce-success]
+2026-06-22 21:51:24 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:24 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:25 - INFO - PASSED: test_login_con_datos_csv[locked_out_user-secret_sauce-locked]
+2026-06-22 21:51:26 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:26 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:27 - INFO - PASSED: test_login_con_datos_csv[problem_user-secret_sauce-success]
+2026-06-22 21:51:27 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:27 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:29 - INFO - PASSED: test_login_exitoso
+2026-06-22 21:51:29 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:29 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:30 - INFO - PASSED: test_login_usuario_bloqueado
+2026-06-22 21:51:31 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:31 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:32 - INFO - PASSED: test_login_password_incorrecto
+2026-06-22 21:51:32 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:33 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:34 - INFO - PASSED: test_login_usuario_random_invalido[0]
+2026-06-22 21:51:34 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:34 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:36 - INFO - PASSED: test_login_usuario_random_invalido[1]
+2026-06-22 21:51:36 - INFO - ====== WebDriver manager ======
+2026-06-22 21:51:36 - INFO - Driver [/home/ubuntu/.wdm/drivers/chromedriver/linux64/149.0.7827.155/chromedriver-linux64/chromedriver] found in cache by browser version
+2026-06-22 21:51:38 - INFO - PASSED: test_login_usuario_random_invalido[2]

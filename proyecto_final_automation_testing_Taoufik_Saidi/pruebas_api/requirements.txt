@@ -1,0 +1,7 @@
+pytest
+requests
+pytest-html
+pytest-check
+pytest-metadata
+behave
+python-dotenv

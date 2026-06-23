@@ -1,0 +1,77 @@
+Característica: Gestión de Posts en JSONPlaceholder # features/posts.feature:3
+  Como tester de API
+  Quiero verificar los endpoints de posts
+  Para asegurar que funcionan correctamente
+  @smoke
+  Escenario: Obtener todos los posts                         # features/posts.feature:9
+    Dado que el servicio de posts está disponible            # features/steps/api_posts_steps.py:5
+    Cuando solicito todos los posts                          # features/steps/api_posts_steps.py:10
+    Entonces la respuesta tiene código 200                   # features/steps/api_posts_steps.py:30
+    Y la respuesta contiene una lista con más de 0 elementos # features/steps/api_posts_steps.py:37
+
+  @smoke
+  Escenario: Obtener un post por ID                         # features/posts.feature:16
+    Dado que el servicio de posts está disponible           # features/steps/api_posts_steps.py:5
+    Cuando solicito el post con ID 1                        # features/steps/api_posts_steps.py:15
+    Entonces la respuesta tiene código 200                  # features/steps/api_posts_steps.py:30
+    Y el post contiene los campos "id, title, body, userId" # features/steps/api_posts_steps.py:44
+    Y el campo "id" tiene el valor 1                        # features/steps/api_posts_steps.py:51
+
+  @negativo
+  Escenario: Obtener un post inexistente          # features/posts.feature:24
+    Dado que el servicio de posts está disponible # features/steps/api_posts_steps.py:5
+    Cuando solicito el post con ID 99999          # features/steps/api_posts_steps.py:15
+    Entonces la respuesta tiene código 404        # features/steps/api_posts_steps.py:30
+
+  @smoke
+  Escenario: Crear un nuevo post                                                                   # features/posts.feature:30
+    Dado que el servicio de posts está disponible                                                  # features/steps/api_posts_steps.py:5
+    Cuando creo un post con título "Post de prueba BDD" y cuerpo "Contenido BDD" para el usuario 1 # features/steps/api_posts_steps.py:20
+    Entonces la respuesta tiene código 201                                                         # features/steps/api_posts_steps.py:30
+    Y el post creado tiene título "Post de prueba BDD"                                             # features/steps/api_posts_steps.py:57
+    Y el post creado tiene cuerpo "Contenido BDD"                                                  # features/steps/api_posts_steps.py:63
+    Y la respuesta contiene el campo "id"                                                          # features/steps/api_posts_steps.py:69
+
+  @smoke
+  Escenario: Eliminar un post                     # features/posts.feature:39
+    Dado que el servicio de posts está disponible # features/steps/api_posts_steps.py:5
+    Cuando elimino el post con ID 1               # features/steps/api_posts_steps.py:25
+    Entonces la respuesta tiene código 200        # features/steps/api_posts_steps.py:30
+
+Característica: Gestión de Usuarios en JSONPlaceholder # features/users.feature:3
+  Como tester de API
+  Quiero verificar los endpoints de usuarios
+  Para asegurar que funcionan correctamente
+  @smoke
+  Escenario: Obtener todos los usuarios              # features/users.feature:9
+    Dado que el servicio de usuarios está disponible # features/steps/api_users_steps.py:5
+    Cuando solicito todos los usuarios               # features/steps/api_users_steps.py:10
+    Entonces la respuesta tiene código 200           # features/steps/api_posts_steps.py:30
+    Y la respuesta contiene exactamente 10 usuarios  # features/steps/api_users_steps.py:31
+
+  @smoke
+  Escenario: Obtener un usuario por ID                                           # features/users.feature:16
+    Dado que el servicio de usuarios está disponible                             # features/steps/api_users_steps.py:5
+    Cuando solicito el usuario con ID 1                                          # features/steps/api_users_steps.py:15
+    Entonces la respuesta tiene código 200                                       # features/steps/api_posts_steps.py:30
+    Y el usuario contiene los campos "id, name, username, email, address, phone" # features/steps/api_users_steps.py:38
+    Y el campo "id" tiene el valor 1                                             # features/steps/api_posts_steps.py:51
+
+  @smoke
+  Escenario: Crear un nuevo usuario                                                                    # features/users.feature:24
+    Dado que el servicio de usuarios está disponible                                                   # features/steps/api_users_steps.py:5
+    Cuando creo un usuario con nombre "Test BDD User", username "bdd_tester" y email "bdd@testing.com" # features/steps/api_users_steps.py:20
+    Entonces la respuesta tiene código 201                                                             # features/steps/api_posts_steps.py:30
+    Y el usuario creado tiene nombre "Test BDD User"                                                   # features/steps/api_users_steps.py:45
+    Y el usuario creado tiene username "bdd_tester"                                                    # features/steps/api_users_steps.py:51
+    Y el usuario creado tiene email "bdd@testing.com"                                                  # features/steps/api_users_steps.py:57
+    Y la respuesta contiene el campo "id"                                                              # features/steps/api_posts_steps.py:69
+
+  @smoke
+  Escenario: Encadenamiento crear y obtener usuario                                                # features/users.feature:34
+    Dado que el servicio de usuarios está disponible                                               # features/steps/api_users_steps.py:5
+    Cuando creo un usuario con nombre "Encadenado", username "chain_user" y email "chain@test.com" # features/steps/api_users_steps.py:20
+    Entonces la respuesta tiene código 201                                                         # features/steps/api_posts_steps.py:30
+    Cuando solicito el usuario creado por su ID                                                    # features/steps/api_users_steps.py:26
+    Entonces la respuesta tiene código 200 o 404                                                   # features/steps/api_users_steps.py:63
+
